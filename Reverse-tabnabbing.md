@@ -14,10 +14,14 @@ Reverse tabnabbing on the other hand, does not require an XSS vulnerability but 
 
 I will only be discussing reverse tabnabbing as this was requested. (Google, Facebook and LinkedIn were/are prone to this).
 
-In order to perform this attack, the following elements are required:
+In order to perform this attack, the following elements are required/could come in handy :
 
-1. Your own website, preferably hosted on a VPS.
-2. 
+1. Your own website, preferably hosted on a VPS, as free hosting services will detect your 'malicious' code.
+2. Social Engineering Toolkit (SET), standard on Linux Kali, this makes it easy to scrape (copy), website login pages.
+
+
+
+
 
 
 
